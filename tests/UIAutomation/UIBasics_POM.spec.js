@@ -1,5 +1,5 @@
 import { test, expect } from '@playwright/test';
-import { LoginPage } from '../PageObjectModule/loginpage';
+import { LoginPage } from '../../PageObjectModule/loginpage';
 
 test('User Login', async ({ page }) => {
   await page.goto("https://rahulshettyacademy.com/loginpagePractise/");
